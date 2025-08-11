@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# IDE configs (PyCharm, IntelliJ IDEA)
+.idea/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Test reports / coverage
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache/
+
+# Environment variables files
+*.env
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Local development configs
+*.local
