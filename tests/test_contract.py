@@ -31,4 +31,4 @@ def test_create_user_invalid_email(invalid_email):
 
 def test_get_user_not_found():
     res = requests.get(f"{Endpoints.USERS}/999999")
-    assert res.status_code == 200
+    assert res.status_code == 404
